@@ -190,7 +190,6 @@ footer a{color:#f7e6d8}
       <a href="#contact">اتصل بينا</a>
     </nav>
     <div class="nav-actions">
-      <a class="btn btn-ghost" href="https://wa.me/201055550199" target="_blank" rel="noopener">كلّمنا واتساب</a>
       <button class="cart-btn" id="openCart" aria-label="السلة">🛒 السلة <span class="cart-count" id="cartCount">0</span></button>
     </div>
   </div>
@@ -202,7 +201,7 @@ footer a{color:#f7e6d8}
       <div>
         <span class="eyebrow">🐄 ذبح حلال وطازة النهاردة</span>
         <h1>لحوم بلدي <em>طازة</em><br>تتقطع قدامك وتوصلك نفس اليوم</h1>
-        <p class="lead">بنشتري من مزارع بنعرفها، وبنقطع بعد الطلب مش قبله. تختار اللي يعجبك من الموقع، وتأكد الطلب على واتساب، وإحنا نوصلك مبرد لحد باب البيت.</p>
+        <p class="lead">بنشتري من مزارع بنعرفها، وبنقطع بعد الطلب مش قبله. تختار اللي يعجبك من الموقع، وتأكد الطلب، وإحنا نوصلك مبرد لحد باب البيت.</p>
         <div class="hero-cta">
           <a class="btn btn-primary" href="#products">اطلب دلوقتي</a>
           <a class="btn btn-ghost" href="#delivery">اعرف مناطق التوصيل</a>
@@ -284,11 +283,9 @@ footer a{color:#f7e6d8}
     <div class="wrap">
       <div>
         <h2>اطلب أو اسأل، إحنا موجودين</h2>
-        <p>أسرع طريقة إنك تبعتلنا على واتساب باللي عايزه، وإحنا نأكدلك السعر والموعد.</p>
-        <a class="btn btn-primary" href="https://wa.me/201055550199" target="_blank" rel="noopener">اطلب على واتساب</a>
+        <p>ابعتلنا اللي عايزه وإحنا نأكدلك السعر والموعد.</p>
       </div>
       <div class="rows">
-        <div class="row"><span class="k">📞</span><a href="tel:+201055550199" dir="ltr">010 5555 0199</a></div>
         <div class="row"><span class="k">📍</span> 24 شارع السودان، الجيزة</div>
         <div class="row"><span class="k">🕒</span> كل يوم من 10 الصبح لـ 11 بالليل</div>
         <div class="row"><span class="k">💳</span> كاش عند الاستلام · إنستاباي · فودافون كاش</div>
@@ -316,7 +313,7 @@ footer a{color:#f7e6d8}
     <div class="sum"><span>التوصيل</span><span id="shipping">30 جنيه</span></div>
     <div class="sum total"><span>المطلوب</span><span id="total">0 جنيه</span></div>
     <div class="pays"><span class="pay">كاش عند الاستلام</span><span class="pay">إنستاباي</span><span class="pay">فودافون كاش</span></div>
-    <button class="btn btn-primary" id="checkout" style="width:100%">أكد الطلب على واتساب</button>
+    <button class="btn btn-primary" id="checkout" style="width:100%">أكد الطلب</button>
   </div>
 </aside>
 <div class="toast" id="toast">تمت الإضافة للسلة</div>
@@ -429,7 +426,7 @@ document.getElementById('checkout').onclick = ()=>{
     'العنوان: ',
     'المنطقة: '
   ].join('\n');
-  window.open('https://wa.me/201055550199?text='+encodeURIComponent(msg),'_blank');
+  alert('ده نموذج لشكل المتجر، الطلب مش بيتبعت لحد.');
 };
 
 document.getElementById('year').textContent = new Date().getFullYear();
