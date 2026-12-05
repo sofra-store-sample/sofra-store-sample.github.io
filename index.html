@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سفرة للحوم | لحوم بلدي طازة توصلك لحد باب البيت</title>
+<meta name="description" content="سفرة للحوم: لحوم بلدي وضاني وفراخ طازة، تتقطع قدامك وتوصلك مبردة في نفس اليوم داخل الجيزة والمهندسين والدقي. اطلب على واتساب.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1d1412;
+  --muted:#6b5a53;
+  --wine:#7d1f2d;
+  --wine-dark:#5d1521;
+  --gold:#c99a3f;
+  --cream:#fdf7f0;
+  --cream-2:#f6e9db;
+  --line:#e7d5c3;
+  --green:#1f7a4d;
+  --shadow:0 12px 30px rgba(93,21,33,.10);
+  --radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:"Cairo",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;
+  background:var(--cream);color:var(--ink);line-height:1.75;
+}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{width:min(1140px,92%);margin-inline:auto}
+
+/* top strip */
+.strip{background:var(--wine-dark);color:#f7e6d8;font-size:13px}
+.strip .wrap{display:flex;gap:18px;justify-content:space-between;align-items:center;padding:9px 0;flex-wrap:wrap}
+.strip span{display:inline-flex;align-items:center;gap:6px}
+
+/* header */
+header{position:sticky;top:0;z-index:40;background:rgba(253,247,240,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:12px;font-weight:900;font-size:22px;letter-spacing:-.2px}
+.brand .mark{width:44px;height:44px;border-radius:14px;background:linear-gradient(145deg,var(--wine),#a8323f);display:grid;place-items:center;color:#fff;font-size:22px;box-shadow:var(--shadow)}
+.brand small{display:block;font-size:11px;font-weight:600;color:var(--muted);letter-spacing:.6px}
+.links{display:flex;gap:22px;font-weight:600;font-size:15px}
+.links a{padding:6px 2px;border-bottom:2px solid transparent;transition:.2s}
+.links a:hover{border-color:var(--gold);color:var(--wine)}
+.nav-actions{display:flex;align-items:center;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;cursor:pointer;font-family:inherit;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;transition:transform .15s,box-shadow .15s,background .2s}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--wine);color:#fff;box-shadow:0 10px 22px rgba(125,31,45,.25)}
+.btn-primary:hover{background:var(--wine-dark)}
+.btn-ghost{background:#fff;color:var(--wine);border:1.5px solid var(--line)}
+.cart-btn{position:relative;background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:10px 16px;font-family:inherit;font-weight:700;cursor:pointer;display:inline-flex;gap:8px;align-items:center}
+.cart-count{background:var(--wine);color:#fff;border-radius:999px;font-size:12px;min-width:22px;height:22px;display:grid;place-items:center;padding:0 6px}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:
+  radial-gradient(1000px 420px at 85% -10%, #f9e3cf 0%, transparent 60%),
+  linear-gradient(180deg,#fffdfa,#fdf7f0)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding:64px 0 56px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);color:var(--wine);font-weight:700;font-size:13px;padding:7px 14px;border-radius:999px}
+h1{font-size:clamp(30px,4.4vw,52px);line-height:1.25;margin:18px 0 14px;font-weight:900;letter-spacing:-.5px}
+h1 em{font-style:normal;color:var(--wine);position:relative}
+h1 em::after{content:"";position:absolute;right:0;left:0;bottom:4px;height:10px;background:rgba(201,154,63,.28);z-index:-1;border-radius:6px}
+.lead{font-size:17px;color:var(--muted);max-width:46ch}
+.hero-cta{display:flex;gap:12px;margin-top:26px;flex-wrap:wrap}
+.trust{display:flex;gap:22px;margin-top:30px;flex-wrap:wrap;font-size:14px;font-weight:600;color:var(--muted)}
+.trust div{display:flex;align-items:center;gap:8px}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--green)}
+.hero-art{position:relative;aspect-ratio:1/1;border-radius:32px;background:linear-gradient(160deg,#7d1f2d,#4a101a);box-shadow:0 30px 60px rgba(74,16,26,.28);display:grid;place-items:center;overflow:hidden}
+.hero-art .plate{width:74%;aspect-ratio:1/1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff8ef,#f0d8c0 60%,#e2c3a4);box-shadow:inset 0 0 0 14px #fff8ef,inset 0 0 0 16px #ead2ba;display:grid;place-items:center;font-size:clamp(60px,9vw,104px)}
+.hero-art .tag{position:absolute;background:#fff;border-radius:14px;padding:10px 14px;font-weight:700;font-size:13px;box-shadow:var(--shadow)}
+.hero-art .tag.t1{top:18px;right:18px}
+.hero-art .tag.t2{bottom:18px;left:18px;color:var(--wine)}
+
+/* sections */
+section{padding:64px 0}
+.sec-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:28px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(24px,3vw,34px);margin:0;font-weight:900;letter-spacing:-.3px}
+.sec-head p{margin:6px 0 0;color:var(--muted)}
+.pill{background:var(--cream-2);color:var(--wine);border-radius:999px;padding:8px 14px;font-size:13px;font-weight:700}
+
+/* products */
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .18s,box-shadow .18s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.card .pic{aspect-ratio:4/3;display:grid;place-items:center;font-size:46px;background:linear-gradient(150deg,#fdf1e4,#f7e2cd)}
+.card .body{padding:16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{margin:0;font-size:17px;font-weight:800}
+.card p{margin:0;color:var(--muted);font-size:13.5px;line-height:1.6;flex:1}
+.price{display:flex;align-items:baseline;gap:6px;font-weight:900;color:var(--wine);font-size:19px}
+.price small{font-weight:600;color:var(--muted);font-size:12px}
+.add{width:100%;margin-top:6px;background:var(--cream-2);color:var(--wine-dark);border:0;border-radius:12px;padding:11px;font-family:inherit;font-weight:800;cursor:pointer;transition:.18s}
+.add:hover{background:var(--wine);color:#fff}
+
+/* delivery */
+.delivery{background:var(--cream-2)}
+.del-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.del{background:#fff;border-radius:var(--radius);padding:24px;border:1px solid var(--line)}
+.del h3{margin:0 0 8px;font-size:18px}
+.del p{margin:0;color:var(--muted);font-size:14.5px}
+.del .ico{width:46px;height:46px;border-radius:14px;background:var(--cream-2);display:grid;place-items:center;font-size:22px;margin-bottom:12px}
+
+/* about */
+.about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.about ul{margin:18px 0 0;padding:0;list-style:none;display:grid;gap:12px}
+.about li{display:flex;gap:10px;align-items:flex-start;font-size:15.5px}
+.about li b{font-weight:800}
+.check{color:var(--green);font-weight:900}
+.quote{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow)}
+.quote p{margin:0;font-size:17px;line-height:1.9}
+.quote .who{margin-top:14px;color:var(--muted);font-size:13.5px;font-weight:700}
+
+/* contact */
+.contact{background:linear-gradient(160deg,#4a101a,#7d1f2d);color:#fdf1e4}
+.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.contact h2{font-size:clamp(24px,3vw,34px);margin:0 0 12px;font-weight:900}
+.contact p{color:#f3d9c6;margin:0 0 22px}
+.contact .rows{display:grid;gap:14px}
+.contact .row{display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:14px 16px;font-weight:700}
+.contact .row span.k{font-size:20px}
+.contact .row a{text-decoration:underline;text-underline-offset:4px}
+.contact .btn-primary{background:var(--gold);color:#3a1016;box-shadow:none}
+.contact .btn-primary:hover{background:#dcae52}
+
+footer{background:#2a0c12;color:#e9cfc0;padding:34px 0;font-size:13.5px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+footer a{color:#f7e6d8}
+
+/* cart drawer */
+.overlay{position:fixed;inset:0;background:rgba(29,20,18,.45);opacity:0;pointer-events:none;transition:.25s;z-index:60}
+.overlay.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;left:0;height:100%;width:min(420px,94vw);background:var(--cream);z-index:70;transform:translateX(-102%);transition:transform .28s cubic-bezier(.3,.8,.4,1);display:flex;flex-direction:column;box-shadow:0 0 60px rgba(0,0,0,.25)}
+.drawer.on{transform:translateX(0)}
+.drawer header{position:static;background:#fff;border-bottom:1px solid var(--line);padding:16px 20px;display:flex;justify-content:space-between;align-items:center;backdrop-filter:none}
+.drawer h3{margin:0;font-size:18px}
+.drawer .items{flex:1;overflow:auto;padding:16px 20px;display:grid;gap:14px;align-content:start}
+.ci{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px}
+.ci .emoji{font-size:26px}
+.ci .n{font-weight:800;font-size:14.5px}
+.ci .p{color:var(--muted);font-size:13px}
+.qty{display:inline-flex;align-items:center;gap:8px;background:var(--cream-2);border-radius:999px;padding:4px 6px}
+.qty button{border:0;background:#fff;width:26px;height:26px;border-radius:50%;font-weight:900;cursor:pointer;color:var(--wine);font-family:inherit}
+.qty span{min-width:16px;text-align:center;font-weight:800;font-size:14px}
+.drawer .foot{border-top:1px solid var(--line);padding:16px 20px;background:#fff;display:grid;gap:12px}
+.sum{display:flex;justify-content:space-between;font-size:14.5px;color:var(--muted)}
+.sum.total{font-size:18px;font-weight:900;color:var(--ink)}
+.pays{display:flex;gap:8px;flex-wrap:wrap}
+.pay{background:var(--cream-2);border-radius:999px;padding:6px 12px;font-size:12.5px;font-weight:700;color:var(--wine-dark)}
+.empty{color:var(--muted);text-align:center;padding:40px 10px;font-size:14.5px}
+.toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:12px 20px;border-radius:999px;font-weight:700;font-size:14px;opacity:0;transition:.25s;z-index:80;pointer-events:none}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+@media(max-width:980px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .hero .wrap,.about .wrap,.contact .wrap{grid-template-columns:1fr;gap:32px}
+  .del-grid{grid-template-columns:1fr}
+  .links{display:none}
+}
+@media(max-width:560px){
+  .grid{grid-template-columns:1fr}
+  section{padding:44px 0}
+  .hero .wrap{padding:40px 0}
+  .strip .wrap{font-size:11.5px;gap:8px}
+  .nav-actions .btn-ghost{display:none}
+}
+</style>
+</head>
+<body>
+
+<div class="strip">
+  <div class="wrap">
+    <span>🚚 توصيل مبرد لحد باب البيت في الجيزة والمهندسين والدقي</span>
+    <span>🕒 من 10 الصبح لـ 11 بالليل — طول أيام الأسبوع</span>
+  </div>
+</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top">
+      <span class="mark">🥩</span>
+      <span>سفرة للحوم<small>لحوم بلدي طازة كل يوم</small></span>
+    </a>
+    <nav class="links">
+      <a href="#products">المنتجات</a>
+      <a href="#delivery">التوصيل</a>
+      <a href="#about">عننا</a>
+      <a href="#contact">اتصل بينا</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-ghost" href="https://wa.me/201055550199" target="_blank" rel="noopener">كلّمنا واتساب</a>
+      <button class="cart-btn" id="openCart" aria-label="السلة">🛒 السلة <span class="cart-count" id="cartCount">0</span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">🐄 ذبح حلال وطازة النهاردة</span>
+        <h1>لحوم بلدي <em>طازة</em><br>تتقطع قدامك وتوصلك نفس اليوم</h1>
+        <p class="lead">بنشتري من مزارع بنعرفها، وبنقطع بعد الطلب مش قبله. تختار اللي يعجبك من الموقع، وتأكد الطلب على واتساب، وإحنا نوصلك مبرد لحد باب البيت.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#products">اطلب دلوقتي</a>
+          <a class="btn btn-ghost" href="#delivery">اعرف مناطق التوصيل</a>
+        </div>
+        <div class="trust">
+          <div><i class="dot"></i> توصيل مبرد ومغلف</div>
+          <div><i class="dot"></i> الوزن قدامك بالميزان</div>
+          <div><i class="dot"></i> لو مش عاجبك، بنرجّع فلوسك</div>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="plate">🥩</div>
+        <div class="tag t1">🐄 كندوز بلدي</div>
+        <div class="tag t2">طازة النهاردة</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="products">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>أسعار النهاردة</h2>
+          <p>الأسعار بالكيلو، وبتتحدّث كل يوم الصبح حسب السوق.</p>
+        </div>
+        <span class="pill">التوصيل مجاني لأوردرات أكتر من 500 جنيه</span>
+      </div>
+      <div class="grid" id="productGrid"></div>
+    </div>
+  </section>
+
+  <section class="delivery" id="delivery">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>التوصيل بيوصل فين وإمتى؟</h2>
+          <p>بنوصل كل يوم، والأوردر اللي بييجي قبل 5 العصر بيوصل نفس اليوم.</p>
+        </div>
+      </div>
+      <div class="del-grid">
+        <div class="del">
+          <div class="ico">📍</div>
+          <h3>المناطق</h3>
+          <p>الجيزة، الدقي، المهندسين، العجوزة، فيصل، والهرم. لو أنت برّه المناطق دي كلّمنا وبنشوف أقرب حل.</p>
+        </div>
+        <div class="del">
+          <div class="ico">🕒</div>
+          <h3>المواعيد</h3>
+          <p>من 10 الصبح لـ 11 بالليل. الطلبات اللي بعد 5 العصر بتوصل تاني يوم الصبح.</p>
+        </div>
+        <div class="del">
+          <div class="ico">💵</div>
+          <h3>مصاريف التوصيل</h3>
+          <p>30 جنيه داخل المناطق، ومجاني لو الأوردر أكتر من 500 جنيه. الدفع كاش عند الاستلام أو تحويل.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="wrap">
+      <div>
+        <h2>مين إحنا؟</h2>
+        <p class="lead">سفرة للحوم محل صغير في الجيزة، بدأ بحاجة واحدة: إن اللحمة اللي بتوصل بيتك تبقى زي اللي بتشتريها بإيدك من عند الجزار.</p>
+        <ul>
+          <li><span class="check">✔</span><span><b>بنشتري بنفسنا</b> من مزارع بنتعامل معاها من سنين، مش من وسطاء.</span></li>
+          <li><span class="check">✔</span><span><b>بنقطع بعد الطلب</b>، وبنوزن قدامك، والسعر اللي في الفاتورة هو اللي بتدفعه.</span></li>
+          <li><span class="check">✔</span><span><b>تغليف مبرد</b> يحافظ على اللحمة لحد ما توصل، وبتتحفظ في الفريزر عادي.</span></li>
+        </ul>
+      </div>
+      <div class="quote">
+        <p>«أول مرة أطلب لحمة أونلاين وطلعت زي اللي بجيبها بنفسي. الوزن مظبوط والتوصيل جه في نفس اليوم، والكفتة كانت أحلى حاجة.»</p>
+        <div class="who">— منى ع., الدقي</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div>
+        <h2>اطلب أو اسأل، إحنا موجودين</h2>
+        <p>أسرع طريقة إنك تبعتلنا على واتساب باللي عايزه، وإحنا نأكدلك السعر والموعد.</p>
+        <a class="btn btn-primary" href="https://wa.me/201055550199" target="_blank" rel="noopener">اطلب على واتساب</a>
+      </div>
+      <div class="rows">
+        <div class="row"><span class="k">📞</span><a href="tel:+201055550199" dir="ltr">010 5555 0199</a></div>
+        <div class="row"><span class="k">📍</span> 24 شارع السودان، الجيزة</div>
+        <div class="row"><span class="k">🕒</span> كل يوم من 10 الصبح لـ 11 بالليل</div>
+        <div class="row"><span class="k">💳</span> كاش عند الاستلام · إنستاباي · فودافون كاش</div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>© <span id="year">2026</span> سفرة للحوم. كل الحقوق محفوظة.</div>
+    <div>الجيزة · الدقي · المهندسين · فيصل · الهرم</div>
+  </div>
+</footer>
+
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="drawer" aria-label="سلة الطلبات">
+  <header>
+    <h3>سلة الطلبات</h3>
+    <button class="cart-btn" id="closeCart" aria-label="قفل السلة">✕</button>
+  </header>
+  <div class="items" id="cartItems"></div>
+  <div class="foot">
+    <div class="sum"><span>الإجمالي</span><span id="subtotal">0 جنيه</span></div>
+    <div class="sum"><span>التوصيل</span><span id="shipping">30 جنيه</span></div>
+    <div class="sum total"><span>المطلوب</span><span id="total">0 جنيه</span></div>
+    <div class="pays"><span class="pay">كاش عند الاستلام</span><span class="pay">إنستاباي</span><span class="pay">فودافون كاش</span></div>
+    <button class="btn btn-primary" id="checkout" style="width:100%">أكد الطلب على واتساب</button>
+  </div>
+</aside>
+<div class="toast" id="toast">تمت الإضافة للسلة</div>
+
+<script>
+const PRODUCTS = [
+  {id:'kndoz', name:'كندوز بلدي', emoji:'🥩', price:420, desc:'كندوز بلدي طازة، بيتقطع ستيڤ أو مكعبات على حسب طلبك.'},
+  {id:'batalo', name:'بتلو', emoji:'🍖', price:480, desc:'بتلو صغير، طري ومناسب للشوي والطواجن.'},
+  {id:'dani', name:'ضاني بلدي', emoji:'🐑', price:560, desc:'ضاني بلدي، رِيال وكتف، بيتقطع قدامك.'},
+  {id:'farakh', name:'فراخ بلدي', emoji:'🐔', price:165, desc:'فراخ بلدي منظفة وجاهزة، بالكيلو.'},
+  {id:'kebda', name:'كبدة بلدي', emoji:'🫀', price:380, desc:'كبدة طازة النهاردة، متقطعة شرايح رفيعة.'},
+  {id:'sogok', name:'سجق بلدي', emoji:'🌭', price:320, desc:'سجق بلدي متبل في المحل، على حسب طلبك حار أو عادي.'},
+  {id:'kofta', name:'كفتة بلدي', emoji:'🍢', price:390, desc:'كفتة معمولة في المحل بلحمة بلدي وبهارات المحل.'},
+  {id:'reesh', name:'ريش ضاني', emoji:'🍗', price:620, desc:'ريش ضاني للمشويات، متقطعة ومتبلة لو تحب.'}
+];
+
+const cart = new Map();
+const money = n => n.toLocaleString('ar-EG') + ' جنيه';
+
+function renderProducts(){
+  const grid = document.getElementById('productGrid');
+  grid.innerHTML = PRODUCTS.map(p => `
+    <article class="card">
+      <div class="pic" aria-hidden="true">${p.emoji}</div>
+      <div class="body">
+        <h3>${p.name}</h3>
+        <p>${p.desc}</p>
+        <div class="price">${p.price.toLocaleString('ar-EG')} <small>جنيه / كيلو</small></div>
+        <button class="add" data-add="${p.id}">ضيف للسلة</button>
+      </div>
+    </article>`).join('');
+}
+
+function renderCart(){
+  const box = document.getElementById('cartItems');
+  const count = [...cart.values()].reduce((a,b)=>a+b,0);
+  document.getElementById('cartCount').textContent = count;
+  if(!cart.size){
+    box.innerHTML = '<div class="empty">السلة فاضية لسه.<br>اختار من أسعار النهاردة وابدأ طلبك.</div>';
+  } else {
+    box.innerHTML = [...cart.entries()].map(([id,qty])=>{
+      const p = PRODUCTS.find(x=>x.id===id);
+      return `<div class="ci">
+        <div class="emoji">${p.emoji}</div>
+        <div><div class="n">${p.name}</div><div class="p">${money(p.price)} / كيلو</div></div>
+        <div class="qty">
+          <button data-dec="${id}" aria-label="تقليل">−</button><span>${qty}</span><button data-inc="${id}" aria-label="زيادة">+</button>
+        </div>
+      </div>`;
+    }).join('');
+  }
+  const sub = [...cart.entries()].reduce((a,[id,q])=>a+PRODUCTS.find(p=>p.id===id).price*q,0);
+  const ship = sub===0 ? 0 : (sub>=500 ? 0 : 30);
+  document.getElementById('subtotal').textContent = money(sub);
+  document.getElementById('shipping').textContent = sub===0 ? '—' : (ship===0 ? 'مجاني' : money(ship));
+  document.getElementById('total').textContent = money(sub+ship);
+}
+
+function toast(msg){
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('on');
+  clearTimeout(t._h);
+  t._h = setTimeout(()=>t.classList.remove('on'),1600);
+}
+
+document.addEventListener('click', e=>{
+  const add = e.target.closest('[data-add]');
+  if(add){
+    const id = add.dataset.add;
+    cart.set(id,(cart.get(id)||0)+1);
+    renderCart(); toast('تمت الإضافة للسلة');
+    return;
+  }
+  const inc = e.target.closest('[data-inc]');
+  if(inc){ const id=inc.dataset.inc; cart.set(id,cart.get(id)+1); renderCart(); return; }
+  const dec = e.target.closest('[data-dec]');
+  if(dec){
+    const id=dec.dataset.dec; const q=(cart.get(id)||0)-1;
+    if(q<=0) cart.delete(id); else cart.set(id,q);
+    renderCart(); return;
+  }
+});
+
+const overlay = document.getElementById('overlay');
+const drawer = document.getElementById('drawer');
+function openCart(){ drawer.classList.add('on'); overlay.classList.add('on'); }
+function closeCart(){ drawer.classList.remove('on'); overlay.classList.remove('on'); }
+document.getElementById('openCart').onclick = openCart;
+document.getElementById('closeCart').onclick = closeCart;
+overlay.onclick = closeCart;
+
+document.getElementById('checkout').onclick = ()=>{
+  if(!cart.size){ toast('السلة فاضية، اختار حاجة الأول'); return; }
+  const lines = [...cart.entries()].map(([id,q])=>{
+    const p = PRODUCTS.find(x=>x.id===id);
+    return `• ${p.name} — ${q} كيلو`;
+  });
+  const sub = [...cart.entries()].reduce((a,[id,q])=>a+PRODUCTS.find(p=>p.id===id).price*q,0);
+  const ship = sub>=500 ? 0 : 30;
+  const msg = [
+    'السلام عليكم، عايز أطلب من سفرة للحوم:',
+    ...lines,
+    '',
+    `الإجمالي: ${sub} جنيه`,
+    `التوصيل: ${ship? ship+' جنيه':'مجاني'}`,
+    `المطلوب: ${sub+ship} جنيه`,
+    '',
+    'الاسم: ',
+    'العنوان: ',
+    'المنطقة: '
+  ].join('\n');
+  window.open('https://wa.me/201055550199?text='+encodeURIComponent(msg),'_blank');
+};
+
+document.getElementById('year').textContent = new Date().getFullYear();
+renderProducts();
+renderCart();
+</script>
+</body>
+</html>
